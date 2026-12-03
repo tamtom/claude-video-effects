@@ -1,0 +1,41 @@
+{
+  "name": "omar-tamimi-fx-engine",
+  "version": "1.0.0",
+  "description": "The engine for the /orbit, /text-behind, /lock-in, /freeze-frame and /change-background commands for Claude Code.",
+  "license": "MIT",
+  "author": "Omar Tamimi",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "bin": {
+    "omar-fx": "bin/fx.mjs"
+  },
+  "scripts": {
+    "fx": "node bin/fx.mjs"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "4.2.0",
+    "@mediabunny/server": "1.66.0",
+    "@remotion/bundler": "4.0.548",
+    "@remotion/fonts": "4.0.548",
+    "@remotion/layout-utils": "4.0.548",
+    "@remotion/media": "4.0.548",
+    "@remotion/renderer": "4.0.548",
+    "@remotion/video-matting": "4.0.548",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548"
+  },
+  "allowScripts": {
+    "esbuild": false,
+    "node-av": false,
+    "onnxruntime-node": false,
+    "protobufjs": false,
+    "sharp": false
+  },
+  "overrides": {
+    "mediabunny": "1.66.0"
+  }
+}
