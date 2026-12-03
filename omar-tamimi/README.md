@@ -1,4 +1,4 @@
-# 5 video effect commands for Claude Code, by Omar Tamimi
+# 5 video effect commands for Claude Code, by Omar Altamimi
 
 These are 5 slash commands for Claude Code. Each command adds one effect to a talking-head video:
 
@@ -69,7 +69,7 @@ Warning: the Windows installer and the Windows paths are not tested yet. Please 
    /text-behind reel.mp4 0:08-0:09 "كلود كود"
    /lock-in reel.mp4 0:12-0:15
    /lock-in reel.mp4 0:12-0:15 mic
-   /freeze-frame reel.mp4 0:20-0:23 --name "Omar Tamimi" --title "AI creator"
+   /freeze-frame reel.mp4 0:20-0:23 --name "Omar Altamimi" --title "AI creator"
    /change-background reel.mp4 0:25 office.png
    ```
 
@@ -118,7 +118,7 @@ Options:
 
 ```text
 omar-tamimi/
-  LICENSE            MIT, Omar Tamimi
+  LICENSE            MIT, Omar Altamimi
   install.sh         the macOS installer
   install.ps1        the Windows installer
   skills/<command>/  SKILL.md and run.mjs for each of the 5 commands
@@ -142,4 +142,4 @@ omar-tamimi/
 
 ## Credits
 
-The effects pack in the rest of this repo (`/effects`, 56 effects) is by [Vibha Ramprakash (@vibha.in.progress)](https://instagram.com/vibha.in.progress). These 5 commands are separate code by Omar Tamimi.
+The effects pack in the rest of this repo (`/effects`, 56 effects) is by [Vibha Ramprakash (@vibha.in.progress)](https://instagram.com/vibha.in.progress). These 5 commands are separate code by Omar Altamimi.

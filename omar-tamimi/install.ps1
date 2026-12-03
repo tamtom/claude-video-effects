@@ -1,4 +1,4 @@
-# Install the 5 commands by Omar Tamimi for Claude Code on Windows:
+# Install the 5 commands by Omar Altamimi for Claude Code on Windows:
 # /orbit, /text-behind, /lock-in, /freeze-frame, and /change-background.
 #
 #   powershell -ExecutionPolicy Bypass -File "$HOME\.claude\skills\effects\omar-tamimi\install.ps1"

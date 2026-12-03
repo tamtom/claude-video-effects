@@ -150,6 +150,6 @@ This covers every effect in this repo, including the ones published before 28 No
 
 Licence: [PolyForm Shield 1.0.0](https://polyformproject.org/licenses/shield/1.0.0), full text in [`LICENSE`](LICENSE). Fonts and models keep their own licences (see Credits). Want to use the effects inside something you sell? Message me on Instagram first: [@vibha.in.progress](https://instagram.com/vibha.in.progress)
 
-## Extra commands by Omar Tamimi (`omar-tamimi/`)
+## Extra commands by Omar Altamimi (`omar-tamimi/`)
 
-This fork adds 5 slash commands: `/orbit`, `/text-behind`, `/lock-in`, `/freeze-frame`, and `/change-background`. The install steps are in [`omar-tamimi/README.md`](omar-tamimi/README.md). The `omar-tamimi/` folder is by Omar Tamimi under the MIT licence ([`omar-tamimi/LICENSE`](omar-tamimi/LICENSE)). The rest of this repo is by Vibha Ramprakash ([@vibha.in.progress](https://instagram.com/vibha.in.progress)) and stays under her PolyForm Shield 1.0.0 licence.
+This fork adds 5 slash commands: `/orbit`, `/text-behind`, `/lock-in`, `/freeze-frame`, and `/change-background`. The install steps are in [`omar-tamimi/README.md`](omar-tamimi/README.md). The `omar-tamimi/` folder is by Omar Altamimi under the MIT licence ([`omar-tamimi/LICENSE`](omar-tamimi/LICENSE)). The rest of this repo is by Vibha Ramprakash ([@vibha.in.progress](https://instagram.com/vibha.in.progress)) and stays under her PolyForm Shield 1.0.0 licence.

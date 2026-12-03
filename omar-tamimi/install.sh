@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Install the 5 commands by Omar Tamimi for Claude Code on macOS:
+# Install the 5 commands by Omar Altamimi for Claude Code on macOS:
 # /orbit, /text-behind, /lock-in, /freeze-frame, and /change-background.
 #
 #   bash ~/.claude/skills/effects/omar-tamimi/install.sh
