@@ -245,7 +245,7 @@ const setup = async () => {
   log('setup: the MediaPipe models')
   await runPy('models.py', [])
   log('setup: the Python packages (once, about 1 minute)')
-  for (const s of ['analyse.py', 'person-matte.py', 'track-object.py', 'matte.py']) await runPy(s, ['--help'])
+  for (const s of ['analyse.py', 'person-matte.py', 'track-object.py', 'matte.py']) await runPy(s, ['--help'], { quiet: true })
   log('setup: the MODNet matte')
   try {
     const vm = await import('@remotion/video-matting')

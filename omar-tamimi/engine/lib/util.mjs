@@ -45,8 +45,9 @@ export const run = (cmd, args, { capture = false, quiet = false, env } = {}) =>
 
 // uv runs the Python scripts. Each script lists its own packages (PEP 723).
 // The env values make MediaPipe and TensorFlow Lite less verbose.
-export const runPy = (script, args) =>
+export const runPy = (script, args, { quiet = false } = {}) =>
   run('uv', ['run', '-q', join(pyDir, script), ...args], {
+    quiet,
     env: { GLOG_minloglevel: '2', TF_CPP_MIN_LOG_LEVEL: '3', PYTHONWARNINGS: 'ignore' },
   })
 
